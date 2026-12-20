@@ -1,18 +1,82 @@
-MIT License
+Research Freedom License
+Version 1.0, Draft 1 (RFL-1.0-draft.1)
 
-Copyright (c) 2026 Research Freedom Compact contributors
+1. Scope
 
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
-associated documentation files (the "Software"), to deal in the Software without restriction, including
-without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the
-following conditions:
+"Software" means the material a rights holder offers under this License.
+A "Version" is the Software as distributed, including any modifications
+to it, in source, executable or other form. A separate work does not
+become part of a Version merely by being linked, used or delivered with it.
+To "distribute" is to provide a copy to another person or organization.
+Providing a service without delivering a copy is not distribution.
 
-The above copyright notice and this permission notice shall be included in all copies or substantial
-portions of the Software.
+2. Permission for any purpose
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
-LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
-EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
-IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
-USE OR OTHER DEALINGS IN THE SOFTWARE.
+Each rights holder offering Software under this License grants everyone
+a worldwide, nonexclusive, royalty-free copyright license to use, run,
+copy, modify, combine, publish, display, perform, sublicense, distribute
+and sell that Software, with or without changes, for any purpose.
+
+Each such holder also licenses everyone, on the same terms, to make,
+have made, use, offer for sale, sell and import the Software under patent
+claims it can license that are necessarily infringed by the Software as
+it offers it. The grants last for the life of the rights and are
+irrevocable, subject to the conditions on distribution in section 4.
+
+3. Research freedoms
+
+Every recipient may study, test, benchmark, compare and verify the
+Version received. For these purposes recipients may run, copy, inspect,
+instrument, reverse engineer and modify that Version. They may publish
+their methods, measurements and conclusions, including unfavorable ones,
+or keep them private. No separate permission is required.
+
+These freedoms do not by themselves authorize disclosure of someone
+else's protected code or data. Section 2 continues to apply to the
+Software. This License does not require anyone to provide access to
+a service, a private system or unpublished source code.
+
+4. Conditions on distribution
+
+When you distribute a Version under this License:
+
+(a) Give each recipient this License and the existing copyright notices
+for the Software. Identify any changes you made.
+
+(b) Pass on the Software with all section 2 rights intact. You may
+charge for copies and license your modifications on different terms.
+By distributing, you grant every direct and indirect recipient the
+section 3 freedoms over your modifications, worldwide, irrevocably and
+royalty-free. This grant covers copyrights and patent claims you can
+license to the extent needed to exercise those freedoms. For changes
+made by others, pass on or secure equivalent permissions from their
+rights holders. These freedoms follow the modifications into later
+Versions that include them.
+
+(c) Do not impose or enforce terms in connection with distribution
+that narrow section 2 or 3 rights, even by separate agreement. In particular,
+do not condition testing or publication of results on approval, prior
+review, a waiting period or payment.
+
+Recipients obtain their rights directly from the respective grantors
+without signing another agreement. A noncompliant distribution is not
+authorized by this License. An intermediary's breach does not cancel
+any recipient's rights.
+
+5. Independence
+
+Nothing here limits rights available independently of this License.
+No trademark rights are granted. No pledge, committee decision or later
+license version changes these terms.
+
+6. Warranty and liability
+
+To the extent allowed by law, the Software is supplied as is, without
+any warranty, including of title, noninfringement, merchantability or
+fitness for a particular purpose. To the same extent, no author,
+rights holder or distributor is liable for any loss or damage arising
+from the Software or its use under any theory of liability.
+
+Permission to reuse this text: Anyone may copy and distribute this
+license text to license other works and may publish translations
+identified as such. The English text governs.
